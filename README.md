@@ -14,3 +14,8 @@ npx tauri build
 ```
 
 The executable will be at `src-tauri/target/release/badshell.exe`.
+
+---
+
+<img width="1202" height="832" alt="image" src="https://github.com/user-attachments/assets/70e4c4b1-7228-4ff8-abe7-9da1ef205ede" />
+
